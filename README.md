@@ -27,8 +27,6 @@ To interface a digital sensor with an STM32 microcontroller and automatically co
 8. Repeat steps 5–7 continuously.
 
 
-
-
 ## Program
 while (1)
 {
@@ -46,7 +44,9 @@ while (1)
 
     HAL_Delay(100);
 }
+## output
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/acf0c143-f278-40ba-b101-dea389d22e69" />
 
 
 ## Result
